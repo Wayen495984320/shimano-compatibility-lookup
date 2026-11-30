@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search Shimano's English compatibility charts by model number, compare components, and check ALLTOO and GodLOL accessory fit.">
+  <title>Shimano Compatibility Lookup | ALLTOO</title>
+  <style>{{STYLE}}</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="https://alltoo.cc/">ALLTOO<span>Workshop</span></a>
+      <a class="browse-link" href="#charts">Browse Shimano charts</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="lookup" aria-labelledby="lookup-heading">
+      <h1 id="lookup-heading">Find parts that fit your Shimano setup</h1>
+      <p class="intro">Start with the model printed on the part you already have.</p>
+      <div class="panel">
+        <form id="lookup-form">
+          <label for="model-a">What part do you have?</label>
+          <div class="search-row">
+            <input type="search" id="model-a" placeholder="e.g. RD-R8150" maxlength="60" required autocomplete="off" spellcheck="false" enterkeyhint="search" aria-describedby="model-help">
+            <button type="submit">Check fit</button>
+          </div>
+          <div class="model-suggestions" id="suggestions-a" hidden></div>
+          <p class="input-help" id="model-help">You can start with part of the code, like R8150.</p>
+          <details id="compare">
+            <summary>Check a specific second part</summary>
+            <label for="model-b">Part you want to use
+              <input type="search" id="model-b" placeholder="e.g. EW-EC300 or 11-34T" maxlength="60" autocomplete="off" spellcheck="false" enterkeyhint="search">
+            </label>
+            <div class="model-suggestions" id="suggestions-b" hidden></div>
+          </details>
+        </form>
+        <div class="examples" aria-label="Example lookups">
+          <span>Try an example</span>
+          <button type="button" data-example="RD-R8150|">Di2 charger</button>
+          <button type="button" data-example="BR-M7120|">Brake pads</button>
+          <button type="button" data-example="RD-RX822|">Cassette range</button>
+          <button type="button" data-example="CS-M8100-12|">Freehub</button>
+        </div>
+        <div id="lookup-results" class="results" tabindex="-1" aria-live="polite"></div>
+        <noscript><p>Enable JavaScript for model lookup. Use the chart links below to browse the English directory.</p></noscript>
+      </div>
+    </section>
+    <section id="charts" aria-labelledby="chart-heading">
+      <details id="chart-directory" class="reference-panel">
+        <summary id="chart-heading">Browse all Shimano charts</summary>
+        <p class="muted">{{STATS}} · <a href="https://productinfo.shimano.com/en/compatibility">Official English directory</a></p>
+        <label for="chart-search" class="visually-hidden">Filter charts by topic or chart number</label>
+        <input id="chart-search" type="search" placeholder="Filter charts by topic or chart number">
+        <p class="muted" id="chart-status" role="status"></p>
+        {{CHARTS}}
+      </details>
+    </section>
+    <section id="store-products" aria-labelledby="store-heading">
+      <details class="reference-panel">
+        <summary id="store-heading">Look up an ALLTOO or GodLOL product</summary>
+        <p class="muted">Search by SKU above or select a product below. Store listings reviewed {{STOREDATE}}.</p>
+        <div class="store-list">{{PRODUCTS}}</div>
+      </details>
+    </section>
+    <section class="coverage">
+      <details>
+        <summary>Sources and coverage</summary>
+        <p>{{COVERAGE}} Diagram-based charts open at the original Shimano page or subsection.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Manually reviewed Shimano combinations">
+          <table>
+            <caption>Manually reviewed combinations</caption>
+            <thead><tr><th scope="col">Pair</th><th scope="col">Result and source</th></tr></thead>
+            <tbody>{{PAIRS}}</tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap foot">
+    <p>Independent workshop reference by ALLTOO. Original charts and manuals are hosted by Shimano.</p>
+  </footer>
+  <script type="application/json" id="shimano-data">{{DATA}}</script>
+  <script type="module">
+{{JS}}
+  </script>
+</body>
+</html>
