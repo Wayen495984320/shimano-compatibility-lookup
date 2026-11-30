@@ -1,0 +1,154 @@
+{
+  "checked": "2026-11-26",
+  "aliases": {
+    "L05A-RF": "BP-L05A-RF",
+    "N04C-MF": "BP-N04C-MF"
+  },
+  "pairs": [
+    {
+      "models": ["RD-R9250", "EW-EC300"],
+      "result": "listed",
+      "note": "Shimano lists EW-EC300 for charging through the Dura-Ace RD-R9250 rear derailleur.",
+      "source": "https://bike.shimano.com/en-SG/products/components/pdp.P-EW-EC300.html"
+    },
+    {
+      "models": ["RD-R8150", "EW-EC300"],
+      "result": "listed",
+      "note": "The Ultegra RD-R8150 specification lists the EW-EC300 charging cable.",
+      "source": "https://productinfo.shimano.com/en/spec/road-di2-spec-rear-derailleur"
+    },
+    {
+      "models": ["RD-R7150", "EW-EC300"],
+      "result": "listed",
+      "note": "The Shimano 105 RD-R7150 specification lists the EW-EC300 charging cable. Check the RD model, rather than the number on a shifter.",
+      "source": "https://productinfo.shimano.com/en/spec/road-di2-spec-rear-derailleur"
+    },
+    {
+      "models": ["BT-DN110", "SM-BCR2"],
+      "result": "listed",
+      "note": "Shimano specifies the SM-BCR2 for this internal battery. The charger plugs into a supported junction or display charging port.",
+      "source": "https://si.shimano.com/en/pdfs/dm/RX815/DM-RX815-04-ENG.pdf"
+    },
+    {
+      "models": ["BT-DN110-A", "SM-BCR2"],
+      "result": "listed",
+      "note": "Shimano specifies the SM-BCR2 for this internal battery. Check that the junction or display on the bike has the charging port.",
+      "source": "https://si.shimano.com/en/pdfs/dm/RX815/DM-RX815-04-ENG.pdf"
+    },
+    {
+      "models": ["SM-BTR2", "SM-BCR2"],
+      "result": "listed",
+      "note": "Shimano specifies the SM-BCR2 for SM-BTR2, with the charging connection at the compatible junction or display.",
+      "source": "https://si.shimano.com/en/pdfs/dm/RX815/DM-RX815-04-ENG.pdf"
+    },
+    {
+      "models": ["SM-BTR1", "SM-BCR1"],
+      "result": "listed",
+      "note": "Shimano specifies its SM-BCR1 dock for the removable SM-BTR1 external battery.",
+      "source": "https://si.shimano.com/en/pdfs/dm/M8050/DM-M8050-08-ENG.pdf"
+    },
+    {
+      "models": ["BT-DN320", "EC-DN100"],
+      "result": "listed",
+      "note": "Shimano lists EC-DN100 as the charger for the removable BT-DN320 battery.",
+      "source": "https://bike.shimano.com/products/components/pdp.P-BT-DN320.html"
+    },
+    {
+      "models": ["BT-DN320", "EW-EC300"],
+      "result": "different-system",
+      "note": "The BT-DN320 specification calls for EC-DN100. EW-EC300 is a charging cable for supported in-bike charging ports.",
+      "source": "https://bike.shimano.com/products/components/pdp.P-BT-DN320.html",
+      "secondarySource": "https://bike.shimano.com/en-SG/products/components/pdp.P-EW-EC300.html"
+    },
+    {
+      "models": ["BR-R8170", "BP-L05A-RF"],
+      "result": "listed",
+      "note": "Shimano lists L05A-RF finned resin pads for BR-R8170. Check the rotor and braking-system specifications separately.",
+      "source": "https://productinfo.shimano.com/en/product/BR-R8170"
+    },
+    {
+      "models": ["BR-M8120", "BP-N04C-MF"],
+      "result": "listed",
+      "note": "Shimano lists N04C-MF finned metal pads for BR-M8120. Check that your rotor is approved for metal pads.",
+      "source": "https://productinfo.shimano.com/en/product/BR-M8120"
+    },
+    {
+      "models": ["BR-M8120", "RT-CL800"],
+      "result": "listed",
+      "note": "Shimano lists RT-CL800 as a recommended rotor for this caliper. Confirm rotor diameter, hub mount and any adapter required for your bike.",
+      "source": "https://productinfo.shimano.com/en/product/BR-M8120"
+    },
+    {
+      "models": ["RD-RX825", "EW-EC300"],
+      "result": "listed",
+      "note": "The GRX RD-RX825 specification lists the EW-EC300 charging cable.",
+      "source": "https://productinfo.shimano.com/en/product/RD-RX825"
+    },
+    {
+      "models": ["CS-M8100-12", "MICRO SPLINE"],
+      "result": "listed",
+      "note": "The Shimano XT CS-M8100-12 cassette uses the Micro Spline freehub interface.",
+      "source": "https://productinfo.shimano.com/en/product/CS-M8100-12",
+      "secondarySource": "https://productinfo.shimano.com/en/compatibility/C-731"
+    },
+    {
+      "models": ["CS-M6100-12", "MICRO SPLINE"],
+      "result": "listed",
+      "note": "Shimano specifies a Micro Spline freehub for the Deore CS-M6100-12 cassette.",
+      "source": "https://bike.shimano.com/products/components/pdp.P-CS-M6100-12.html",
+      "secondarySource": "https://productinfo.shimano.com/en/compatibility/C-731"
+    },
+    {
+      "models": ["CS-M7100-12", "MICRO SPLINE"],
+      "result": "listed",
+      "note": "Shimano specifies a Micro Spline freehub for the SLX CS-M7100-12 cassette in both tooth ranges.",
+      "source": "https://bike.shimano.com/products/components/pdp.P-CS-M7100-12.html",
+      "secondarySource": "https://productinfo.shimano.com/en/compatibility/C-731"
+    },
+    {
+      "models": ["BT-DN300", "EW-EC300"],
+      "result": "listed",
+      "note": "Charge this battery through the EW-EC300 port of the supported RD-R9250, RD-R8150, RD-R7150 or RD-RX825 rear derailleur.",
+      "source": "https://productinfo.shimano.com/en/compatibility/C-473#C-842",
+      "secondarySource": "https://productinfo.shimano.com/en/spec/road-di2-spec-rear-derailleur"
+    },
+    {
+      "models": ["BT-E8035-A", "EC-E6002"],
+      "result": "listed",
+      "note": "Shimano lists EC-E6002 for this e-bike battery. Confirm the required charge port or adapter for on-bike or off-bike charging in chart C-562.",
+      "source": "https://productinfo.shimano.com/en/product/BT-E8035-A",
+      "secondarySource": "https://productinfo.shimano.com/en/compatibility/C-562"
+    },
+    {
+      "models": ["BT-E8035-A", "BM-E8030-A"],
+      "result": "listed",
+      "note": "Shimano lists BM-E8030-A among the mounts for the BT-E8035-A integrated e-bike battery.",
+      "source": "https://productinfo.shimano.com/en/product/BT-E8035-A"
+    },
+    {
+      "models": ["BT-E6000", "SM-BTE60"],
+      "result": "listed",
+      "note": "Shimano specifies SM-BTE60 as a charging adapter for BT-E6000. Match the charger in the complete off-bike charging setup.",
+      "source": "https://productinfo.shimano.com/en/product/BT-E6000",
+      "secondarySource": "https://productinfo.shimano.com/en/compatibility/C-562"
+    },
+    {
+      "models": ["BT-E6010", "SM-BTE60"],
+      "result": "listed",
+      "note": "Shimano C-562 shows SM-BTE60 in the off-bike charging path for BT-E6010 with supported chargers. Check the charger's full model number.",
+      "source": "https://productinfo.shimano.com/en/compatibility/C-562"
+    },
+    {
+      "models": ["BT-E8036", "SM-BTE80"],
+      "result": "listed",
+      "note": "Shimano C-562 lists SM-BTE80 as an adapter for charging BT-E8036 off the bike with a supported charger.",
+      "source": "https://productinfo.shimano.com/en/compatibility/C-562"
+    },
+    {
+      "models": ["BT-EN805", "SM-BTE80"],
+      "result": "listed",
+      "note": "Shimano C-562 shows SM-BTE80 in an off-bike charging path for BT-EN805. Use the charger specified for that exact path.",
+      "source": "https://productinfo.shimano.com/en/compatibility/C-562"
+    }
+  ]
+}

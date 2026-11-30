@@ -1,0 +1,186 @@
+{
+  "checked": "2026-11-26",
+  "products": [
+    {
+      "name": "ALLTOO EW-EC300-style USB-C charging adapter",
+      "skus": ["10720"],
+      "handle": "shimano-di2-charger-adapter",
+      "source": "https://productinfo.shimano.com/en/spec/road-di2-spec-rear-derailleur",
+      "fit": [
+        {
+          "codes": ["EW-EC300", "RD-R9250", "RD-R8150", "RD-R7150"],
+          "status": "listed",
+          "note": "The ALLTOO listing specifies an EW-EC300-style charging port. Shimano lists that interface on these road rear derailleurs. Connect the adapter to the derailleur and use a separate USB-C cable."
+        },
+        {
+          "codes": ["BT-DN300", "RD-RX825"],
+          "status": "check",
+          "note": "Check your rear derailleur and its EW-EC300 port. BT-DN300 charges through a supported rear derailleur. The ALLTOO listing describes road Di2, so confirm fit for GRX before buying.",
+          "source": "https://productinfo.shimano.com/en/product/BT-DN300"
+        }
+      ]
+    },
+    {
+      "name": "GodLOL EW-EC300-style magnetic USB-A / USB-C charging cable",
+      "skus": ["10721"],
+      "handle": "for-shimano-ew-ec300-electronic-rear-derailleur-magnetic-charging-cable-4-pin-di2-systems-compatible-with-12-speed-r9270-r9250-r8170-r8150-r7170",
+      "source": "https://productinfo.shimano.com/en/spec/road-di2-spec-rear-derailleur",
+      "fit": [
+        {
+          "codes": ["EW-EC300", "RD-R9250", "RD-R8150", "RD-R7150"],
+          "status": "listed",
+          "note": "The product uses the EW-EC300-style magnetic interface for supported road Di2 rear derailleurs. Use the exact RD code printed on the derailleur and compare the charging connector."
+        },
+        {
+          "codes": ["BT-DN300", "RD-RX825"],
+          "status": "check",
+          "note": "Check the EW-EC300 port on your rear derailleur. BT-DN300 charges through a supported rear derailleur. Confirm fit with the seller for GRX, which is outside the named road groups on the store listing.",
+          "source": "https://productinfo.shimano.com/en/product/BT-DN300"
+        }
+      ]
+    },
+    {
+      "name": "GodLOL SM-BTR1 external battery USB charging dock",
+      "skus": ["10773"],
+      "handle": "godlol-sm-btr1-di2-battery-charging-dock",
+      "source": "https://si.shimano.com/en/pdfs/dm/M8050/DM-M8050-08-ENG.pdf",
+      "fit": [
+        {
+          "codes": ["SM-BTR1", "SM-BCR1"],
+          "status": "listed",
+          "note": "The store dock is made for the removable SM-BTR1 battery. Shimano's reference charger for that battery is SM-BCR1. Check the label on the battery itself."
+        }
+      ]
+    },
+    {
+      "name": "GodLOL SM-BTE60-style STEPS charging adapter",
+      "skus": ["10745"],
+      "handle": "shimano-sm-bte60-adapter",
+      "source": "https://productinfo.shimano.com/en/compatibility/C-562",
+      "fit": [
+        {
+          "codes": ["SM-BTE60", "BT-E6000", "BT-E6001", "BT-E6010"],
+          "status": "listed",
+          "note": "This is an adapter for off-bike charging with a compatible STEPS charger. Match the exact battery and charger in the Shimano chart. The charger is a separate part."
+        },
+        {
+          "codes": ["EC-E6010"],
+          "status": "hold",
+          "note": "The store text mentions EC-E6010. Check the exact code on your charger. The reviewed Shimano C-562 combinations for these batteries list EC-E6000, EC-E6002 and EC-E8004."
+        }
+      ]
+    },
+    {
+      "name": "GodLOL SM-BTE80-style STEPS charging adapter",
+      "skus": ["10758"],
+      "handle": "for-shimano-sm-bte80-adapter-for-bt-e8035-e8035-l-bt-e8036-e8036-l-en805-en805-l-en806",
+      "source": "https://productinfo.shimano.com/en/compatibility/C-562",
+      "fit": [
+        {
+          "codes": ["SM-BTE80", "BT-E8035", "BT-E8035-L", "BT-E8036", "BT-EN805", "BT-EN805-L", "BT-EN806"],
+          "status": "listed",
+          "note": "This adapter is for off-bike charging. Match the exact battery suffix and charger in Shimano C-562. The compatible charger is sold separately."
+        },
+        {
+          "codes": ["BT-E8036-L"],
+          "status": "hold",
+          "note": "The store title or listing mentions BT-E8036-L. The reviewed Shimano SM-BTE80 row lists BT-E8036. Confirm the full battery label and adapter fit before ordering."
+        }
+      ]
+    },
+    {
+      "name": "GodLOL USB charging product (listing under review)",
+      "skus": ["10751"],
+      "handle": "compatible-di2-charger-for-shimano-systems-usb-2-0-for-sm-btr2-bt-dn110-li-ion-batteries-reliable-di2-configuration-charging",
+      "source": "https://si.shimano.com/en/pdfs/dm/RX815/DM-RX815-04-ENG.pdf",
+      "fit": [
+        {
+          "codes": ["SM-BTR2", "BT-DN110", "SM-BCR2", "SM-BTE60", "BT-E6000"],
+          "status": "hold",
+          "note": "The store title points to a STEPS adapter while the description names older internal Di2 batteries. Shimano identifies SM-BCR2 for those Di2 batteries. Store fit is pending confirmation of the actual connector."
+        }
+      ]
+    },
+    {
+      "name": "GodLOL Micro Spline cassette lockring",
+      "skus": ["60104-golden", "60104-RED", "60104-black", "60104-Seven Colors"],
+      "handle": "bicycle-12-speed-titanium-alloy-freewheel-lock-cover",
+      "source": "https://productinfo.shimano.com/en/compatibility/C-731",
+      "fit": [
+        {
+          "codes": ["MICRO SPLINE", "CS-M6100-12", "CS-M7100-12", "CS-M8100-12"],
+          "status": "check",
+          "note": "The store lists selected Shimano 12-speed Micro Spline setups. The Shimano chart identifies the cassette interface. Compare the lockring diameter, threads and cassette dimensions before ordering."
+        }
+      ]
+    },
+    {
+      "name": "GodLOL titanium crank bolt, inner or outer variant",
+      "skus": ["10608-red within", "10608-golden within", "10608-black within", "10608-color outside", "10608-color within", "10608-black outside", "10608-golden outside", "10608-red outside"],
+      "handle": "bicycle-titanium-alloy-crank-screw-crank-bolt-for-shimano-xtr-fc-m9100-double-bike-crank-parts-cycling-crankset-accessories",
+      "source": "https://si.shimano.com/en/pdfs/ev/FC-M9100-4378/EV-FC-M9100-4378B.pdf",
+      "fit": [
+        {
+          "codes": ["FC-M9100", "FC-M9100-1", "FC-M9100-2"],
+          "status": "check",
+          "note": "The store references FC-M9100 and offers distinct inner and outer variants. Match the original part, thread direction and length before ordering. The Shimano diagram helps identify the crank assembly."
+        }
+      ]
+    },
+    {
+      "name": "GodLOL ShiftMount adapter for SRAM shifters",
+      "skus": ["10701-L", "10701-R"],
+      "handle": "shiftmount-adapter-for-integrating-sram-shifters-with-shimano-brakes-i-spec-ev-and-i-spec-ii-compatible",
+      "source": "https://productinfo.shimano.com/en/compatibility/C-157",
+      "fit": [
+        {
+          "codes": ["I-SPEC EV", "I-SPEC II"],
+          "status": "check",
+          "note": "Identify the Shimano brake lever mount and SRAM shifter mount. The store describes the I-SPEC EV version as right side only but lists variants by side. Confirm the exact mount and side with the seller."
+        }
+      ]
+    },
+    {
+      "name": "Clipless pedal parking stand with SPD insert",
+      "skus": ["AT"],
+      "handle": "clipless-pedal-bike-parking-stand-spd-look-keo",
+      "source": "https://bike.shimano.com/technologies/details/pedal-lineup-chart.html",
+      "fit": [
+        {
+          "codes": ["SPD"],
+          "status": "listed",
+          "note": "The store lists the blue insert for Shimano SPD pedals. Compare the insert with the binding on your pedal before use."
+        },
+        {
+          "codes": ["SPD-SL", "SPD-SLR"],
+          "status": "different-interface",
+          "note": "The stand's listing specifies SPD and LOOK KEO inserts. These Shimano road pedal interfaces require a separate fit check."
+        }
+      ]
+    },
+    {
+      "name": "GodLOL 8 mm hydraulic brake hose wrench",
+      "skus": ["10615"],
+      "handle": "bike-disc-brake-cable-wrench-bicycle-hydraulic-brakes-bolt-tool-8mm-for-shimano-for-sram-bicycle-repair-tools-wrenches-tool",
+      "fit": [
+        {
+          "codes": ["8 MM BRAKE HOSE NUT", "8 MM HYDRAULIC BRAKE WRENCH"],
+          "status": "check",
+          "note": "The store specifies an 8 mm wrench and a 1/4-inch drive. Measure the flats on your hose fitting and follow the component maker's service instructions."
+        }
+      ]
+    },
+    {
+      "name": "GodLOL hydraulic brake piston press tool",
+      "skus": ["10566", "10567"],
+      "handle": "bicycle-brake-piston-press-tool-for-sram-aluminium-hydraulic-disc-brake-caliper-piston-press-tools-bike-maintenance-tools",
+      "fit": [
+        {
+          "codes": ["HYDRAULIC BRAKE PISTON PRESS"],
+          "status": "check",
+          "note": "The shop lists Shimano hydraulic calipers in general. Check clearance with the pads removed and follow the caliper service instructions for how to return its pistons."
+        }
+      ]
+    }
+  ]
+}
